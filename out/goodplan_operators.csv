@@ -1,0 +1,9 @@
+plan_id,node_id,physical_op,logical_op,est_rows,est_io_cost,est_cpu_cost,est_subtree_cost,actual_rows,actual_execs,table,index,predicate,warnings,parallel,dop,parent_node_id,estimated_row_size,node_estimate_rows
+goodplan,0.0,Top,Top,1.0,0.0,1e-07,394.47,0.0,0.0,[fulltext_index_docidstatus_254676005],[i3],,,False,48.0,,,1.0
+goodplan,1.0,Compute Scalar,Compute Scalar,1.0,0.0,1e-07,394.47,0.0,0.0,[fulltext_index_docidstatus_254676005],[i3],,,False,48.0,,,1.0
+goodplan,2.0,Nested Loops,Inner Join,1.0,0.0,4.18e-06,394.47,0.0,0.0,[fulltext_index_docidstatus_254676005],[i3],,,False,48.0,,,1.0
+goodplan,3.0,Nested Loops,Inner Join,1.0,0.0,10.0918,394.467,0.0,0.0,[fulltext_index_docidstatus_254676005],[i3],,,False,48.0,,,1.0
+goodplan,5.0,Index Seek,Index Seek,2414320.0,0.0120139,2.65591,2.66792,0.0,0.0,[fulltext_index_docidstatus_254676005],[i3],,,False,48.0,,,2414320.0
+goodplan,6.0,Index Seek,Index Seek,1.0,0.003125,0.0001581,381.707,0.0,0.0,[WorkItemLongTexts],[IX_WorkItemLongTexts_PartitionTextID],,,False,48.0,,,1.0
+goodplan,7.0,Compute Scalar,Compute Scalar,1.0,0.0,1e-07,0.0032832,0.0,0.0,[WorkItemLongTexts],[PK_WorkItemLongtexts],,,False,48.0,,,1.0
+goodplan,8.0,Clustered Index Seek,Clustered Index Seek,1.0,0.003125,0.0001581,0.0032831,0.0,0.0,[WorkItemLongTexts],[PK_WorkItemLongtexts],,,False,48.0,,,1.0

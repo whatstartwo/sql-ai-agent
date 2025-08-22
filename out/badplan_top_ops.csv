@@ -1,0 +1,9 @@
+node_id,physical_op,logical_op,est_rows,est_subtree_cost,actual_rows,actual_execs,table,index
+1.0,Sort,TopN Sort,7.48657,4634.5,0.0,0.0,[WorkItemLongTexts],[PK_WorkItemLongtexts]
+2.0,Nested Loops,Inner Join,7.48657,4634.48,0.0,0.0,[WorkItemLongTexts],[PK_WorkItemLongtexts]
+3.0,Nested Loops,Inner Join,7.48657,4634.48,0.0,0.0,[WorkItemLongTexts],[PK_WorkItemLongtexts]
+7.0,Index Seek,Index Seek,1.0,3037.21,0.0,0.0,[fulltext_index_docidstatus_254676005],[i2]
+4.0,Compute Scalar,Compute Scalar,19210700.0,1516.97,0.0,0.0,[WorkItemLongTexts],[PK_WorkItemLongtexts]
+5.0,Compute Scalar,Compute Scalar,19210700.0,1515.05,0.0,0.0,[WorkItemLongTexts],[PK_WorkItemLongtexts]
+6.0,Clustered Index Scan,Clustered Index Scan,19210700.0,1513.13,0.0,0.0,[WorkItemLongTexts],[PK_WorkItemLongtexts]
+9.0,Clustered Index Seek,Clustered Index Seek,1.0,0.00430863,0.0,0.0,[fulltext_index_docidstatus_254676005],[i1]

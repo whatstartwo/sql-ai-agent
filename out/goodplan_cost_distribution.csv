@@ -1,0 +1,6 @@
+plan_id,physical_op,est_subtree_cost,share_pct
+goodplan,Nested Loops,788.937,40.2055593342142
+goodplan,Compute Scalar,394.4732832,20.103023427041553
+goodplan,Top,394.47,20.102856109635464
+goodplan,Index Seek,384.37492,19.588393816798852
+goodplan,Clustered Index Seek,0.0032831,0.00016731230991848354
